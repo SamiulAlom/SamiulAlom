@@ -4,7 +4,7 @@
 
 <p align="center">I build trustworthy AI for healthcare and practical web apps — models that are calibrated, explainable and honest about uncertainty, and software that people actually use.</p>
 
-<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/public-domain-day-editions">public-domain-day-editions</a> <sub>(2d ago)</sub> · <a href="https://github.com/SamiulAlom/q5-refractive-index-families">q5-refractive-index-families</a> <sub>(4d ago)</sub> · <a href="https://github.com/SamiulAlom/q2-leukaemia-calibration">q2-leukaemia-calibration</a> <sub>(4d ago)</sub></p>
+<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/q8-pv-local-history-threshold">q8-pv-local-history-threshold</a> <sub>(58m ago)</sub> · <a href="https://github.com/SamiulAlom/q9-iot-ids-transformer-budget">q9-iot-ids-transformer-budget</a> <sub>(1h ago)</sub> · <a href="https://github.com/SamiulAlom/public-domain-day-editions">public-domain-day-editions</a> <sub>(3d ago)</sub></p>
 
 ## Featured projects
 
@@ -39,17 +39,19 @@
 <a href="https://github.com/SamiulAlom/sust-bank-loan-project"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/projects/sust-bank-loan-project.svg"><img src="./assets/dark/projects/sust-bank-loan-project.svg" width="49%" alt="BankAI Assistant: GPT-4 chatbot for banking questions; React front end with Laravel back end; Built for the SUST hackathon"></picture></a>
 </p>
 
-<details><summary><b>All other repositories (71)</b> — auto-listed, newest first</summary>
+<details><summary><b>All other repositories (73)</b> — auto-listed, newest first</summary>
 
 | Repository | What it is | Language | ★ | Updated |
 |:--|:--|:--|:-:|:--|
-| [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 2d ago |
+| [q8-pv-local-history-threshold](https://github.com/SamiulAlom/q8-pv-local-history-threshold) | Code and outputs: how much local history a new PV system needs before a trained forecaster beats zero-shot foundation models | Python | 0 | 58m ago |
+| [q9-iot-ids-transformer-budget](https://github.com/SamiulAlom/q9-iot-ids-transformer-budget) | Leakage-aware, budget-aware evaluation of a lightweight tabular transformer for rare-attack detection on NF-UNSW-NB15-v3 (code and outputs) | Python | 0 | 1h ago |
+| [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 3d ago |
 | [q5-refractive-index-families](https://github.com/SamiulAlom/q5-refractive-index-families) | Python project | Python | 0 | 4d ago |
-| [q2-leukaemia-calibration](https://github.com/SamiulAlom/q2-leukaemia-calibration) | Analysis code and outputs: calibration of leukaemia-cell classifiers under dataset shift (C-NMC 2019) | Python | 0 | 4d ago |
-| [q6-flood-unet-index](https://github.com/SamiulAlom/q6-flood-unet-index) | Python project | Python | 0 | 4d ago |
-| [q4-nir-tablet-update](https://github.com/SamiulAlom/q4-nir-tablet-update) | Analysis code and outputs | Python | 0 | 4d ago |
-| [q3-crop-shortcut](https://github.com/SamiulAlom/q3-crop-shortcut) | Analysis code and outputs | Python | 0 | 4d ago |
-| [q1-oct-saliency](https://github.com/SamiulAlom/q1-oct-saliency) | Analysis code and outputs | Jupyter Notebook | 0 | 4d ago |
+| [q2-leukaemia-calibration](https://github.com/SamiulAlom/q2-leukaemia-calibration) | Analysis code and outputs: calibration of leukaemia-cell classifiers under dataset shift (C-NMC 2019) | Python | 0 | 5d ago |
+| [q6-flood-unet-index](https://github.com/SamiulAlom/q6-flood-unet-index) | Python project | Python | 0 | 5d ago |
+| [q4-nir-tablet-update](https://github.com/SamiulAlom/q4-nir-tablet-update) | Analysis code and outputs | Python | 0 | 5d ago |
+| [q3-crop-shortcut](https://github.com/SamiulAlom/q3-crop-shortcut) | Analysis code and outputs | Python | 0 | 5d ago |
+| [q1-oct-saliency](https://github.com/SamiulAlom/q1-oct-saliency) | Analysis code and outputs | Jupyter Notebook | 0 | 5d ago |
 | [old-github-io](https://github.com/SamiulAlom/old-github-io) | Repository | — | 0 | 1w ago |
 | [skin-prn-peer-residual-tbp](https://github.com/SamiulAlom/skin-prn-peer-residual-tbp) | Jupyter Notebook project | Jupyter Notebook | 0 | 1w ago |
 | [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 2w ago |
@@ -137,12 +139,12 @@
 
 | When | What |
 |:--|:--|
-| 2d ago | Pushed to [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) |
+| 58m ago | Pushed to [q8-pv-local-history-threshold](https://github.com/SamiulAlom/q8-pv-local-history-threshold) |
+| 3d ago | Pushed to [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) |
 | 4d ago | Pushed to [q5-refractive-index-families](https://github.com/SamiulAlom/q5-refractive-index-families) |
-| 4d ago | Pushed to [q2-leukaemia-calibration](https://github.com/SamiulAlom/q2-leukaemia-calibration) |
-| 4d ago | Pushed to [q4-nir-tablet-update](https://github.com/SamiulAlom/q4-nir-tablet-update) |
-| 4d ago | Pushed to [q6-flood-unet-index](https://github.com/SamiulAlom/q6-flood-unet-index) |
-| 4d ago | Pushed to [q1-oct-saliency](https://github.com/SamiulAlom/q1-oct-saliency) |
+| 5d ago | Pushed to [q2-leukaemia-calibration](https://github.com/SamiulAlom/q2-leukaemia-calibration) |
+| 5d ago | Pushed to [q4-nir-tablet-update](https://github.com/SamiulAlom/q4-nir-tablet-update) |
+| 5d ago | Pushed to [q6-flood-unet-index](https://github.com/SamiulAlom/q6-flood-unet-index) |
 
 ---
-<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>30 Nov 2026, 00:46 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
+<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>30 Nov 2026, 10:35 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
