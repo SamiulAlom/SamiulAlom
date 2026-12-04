@@ -4,7 +4,7 @@
 
 <p align="center">I build trustworthy AI for healthcare and practical web apps — models that are calibrated, explainable and honest about uncertainty, and software that people actually use.</p>
 
-<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(1d ago)</sub> · <a href="https://github.com/SamiulAlom/Suicide-prediction">Suicide-prediction</a> <sub>(2d ago)</sub> · <a href="https://github.com/SamiulAlom/public-domain-day-editions">public-domain-day-editions</a> <sub>(6d ago)</sub></p>
+<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(2d ago)</sub> · <a href="https://github.com/SamiulAlom/Suicide-prediction">Suicide-prediction</a> <sub>(2d ago)</sub> · <a href="https://github.com/SamiulAlom/public-domain-day-editions">public-domain-day-editions</a> <sub>(1w ago)</sub></p>
 
 ## Featured projects
 
@@ -43,13 +43,13 @@
 
 | Repository | What it is | Language | ★ | Updated |
 |:--|:--|:--|:-:|:--|
-| [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 1d ago |
-| [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 6d ago |
+| [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 2d ago |
+| [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 1w ago |
 | [old-github-io](https://github.com/SamiulAlom/old-github-io) | Repository | — | 0 | 1w ago |
 | [skin-prn-peer-residual-tbp](https://github.com/SamiulAlom/skin-prn-peer-residual-tbp) | Jupyter Notebook project | Jupyter Notebook | 0 | 1w ago |
 | [eu-weee-srm-mfa](https://github.com/SamiulAlom/eu-weee-srm-mfa) | Code and derived results: strategic raw materials in EU WEEE, 2018-2024 | Python | 0 | 3w ago |
 | [ana-hep2-healthy-population-review](https://github.com/SamiulAlom/ana-hep2-healthy-population-review) | Code and derived data: systematic review of ANA positivity by HEp-2 IIF titre in healthy and general populations | Python | 0 | 3w ago |
-| [eu-air-quality-2030-attainment](https://github.com/SamiulAlom/eu-air-quality-2030-attainment) | Code and derived results: probability that EU-27 monitoring stations meet the 2030 air-quality limit values (PM2.5, PM10, NO2), with a rolling-origin hindcast test | Python | 0 | 3w ago |
+| [eu-air-quality-2030-attainment](https://github.com/SamiulAlom/eu-air-quality-2030-attainment) | Code and derived results: probability that EU-27 monitoring stations meet the 2030 air-quality limit values (PM2.5, PM10, NO2), with a rolling-origin hindcast test | Python | 0 | 4w ago |
 | [ecg-hybrid-text-anchored](https://github.com/SamiulAlom/ecg-hybrid-text-anchored) | Hybrid text-anchored learning from heterogeneously annotated 12-lead ECG databases (code, run commands, results, paper sources) | Python | 1 | 1mo ago |
 | [Ai_eng1](https://github.com/SamiulAlom/Ai_eng1) | Flask patient API with a database layer | Python | 0 | 4mo ago |
 | [Semantic-Sentence](https://github.com/SamiulAlom/Semantic-Sentence) | 3-class Bangla semantic sentence classification, 5-fold CV | Jupyter Notebook | 0 | 6mo ago |
@@ -86,7 +86,7 @@
 | [react-mantra](https://github.com/SamiulAlom/react-mantra) | Early web-development practice | JavaScript | 0 | 3y ago |
 | [my-app](https://github.com/SamiulAlom/my-app) | Early web-development practice | JavaScript | 0 | 3y ago |
 | [shopping-Card](https://github.com/SamiulAlom/shopping-Card) | Early web-development practice | HTML | 0 | 3y ago |
-| [Bank](https://github.com/SamiulAlom/Bank) | Early web-development practice | JavaScript | 0 | 3y ago |
+| [Bank](https://github.com/SamiulAlom/Bank) | Early web-development practice | JavaScript | 0 | 4y ago |
 | [css_gird](https://github.com/SamiulAlom/css_gird) | Early web-development practice | HTML | 0 | 4y ago |
 | [coffe_site](https://github.com/SamiulAlom/coffe_site) | Coffee shop landing page | HTML | 1 | 4y ago |
 | [Pasword_generator](https://github.com/SamiulAlom/Pasword_generator) | Random password generator | CSS | 2 | 4y ago |
@@ -131,12 +131,12 @@
 
 | When | What |
 |:--|:--|
-| 1d ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
+| 2d ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
 | 2d ago | Pushed to [Suicide-prediction](https://github.com/SamiulAlom/Suicide-prediction) |
-| 6d ago | Pushed to [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) |
+| 1w ago | Pushed to [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) |
 | 1w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 | 1w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 | 1w ago | Pushed to [agri_AI](https://github.com/SamiulAlom/agri_AI) |
 
 ---
-<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>03 Dec 2026, 16:51 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
+<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>04 Dec 2026, 09:18 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
