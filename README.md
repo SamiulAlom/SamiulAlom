@@ -4,7 +4,7 @@
 
 <p align="center">I build trustworthy AI for healthcare and practical web apps — models that are calibrated, explainable and honest about uncertainty, and software that people actually use.</p>
 
-<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(6d ago)</sub> · <a href="https://github.com/SamiulAlom/Suicide-prediction">Suicide-prediction</a> <sub>(6d ago)</sub> · <a href="https://github.com/SamiulAlom/public-domain-day-editions">public-domain-day-editions</a> <sub>(1w ago)</sub></p>
+<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(1w ago)</sub> · <a href="https://github.com/SamiulAlom/Suicide-prediction">Suicide-prediction</a> <sub>(1w ago)</sub> · <a href="https://github.com/SamiulAlom/public-domain-day-editions">public-domain-day-editions</a> <sub>(1w ago)</sub></p>
 
 ## Featured projects
 
@@ -43,7 +43,7 @@
 
 | Repository | What it is | Language | ★ | Updated |
 |:--|:--|:--|:-:|:--|
-| [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 6d ago |
+| [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 1w ago |
 | [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 1w ago |
 | [old-github-io](https://github.com/SamiulAlom/old-github-io) | Repository | — | 0 | 2w ago |
 | [skin-prn-peer-residual-tbp](https://github.com/SamiulAlom/skin-prn-peer-residual-tbp) | Jupyter Notebook project | Jupyter Notebook | 0 | 2w ago |
@@ -52,10 +52,10 @@
 | [eu-air-quality-2030-attainment](https://github.com/SamiulAlom/eu-air-quality-2030-attainment) | Code and derived results: probability that EU-27 monitoring stations meet the 2030 air-quality limit values (PM2.5, PM10, NO2), with a rolling-origin hindcast test | Python | 0 | 1mo ago |
 | [ecg-hybrid-text-anchored](https://github.com/SamiulAlom/ecg-hybrid-text-anchored) | Hybrid text-anchored learning from heterogeneously annotated 12-lead ECG databases (code, run commands, results, paper sources) | Python | 1 | 1mo ago |
 | [Ai_eng1](https://github.com/SamiulAlom/Ai_eng1) | Flask patient API with a database layer | Python | 0 | 4mo ago |
-| [Semantic-Sentence](https://github.com/SamiulAlom/Semantic-Sentence) | 3-class Bangla semantic sentence classification, 5-fold CV | Jupyter Notebook | 0 | 6mo ago |
-| [News-Classification](https://github.com/SamiulAlom/News-Classification) | Bangla news classification with multilingual BERT | Jupyter Notebook | 0 | 6mo ago |
-| [Liver-Disease-Prediction-](https://github.com/SamiulAlom/Liver-Disease-Prediction-) | Liver disease prediction with a tuned XGBoost voting ensemble | Jupyter Notebook | 0 | 6mo ago |
-| [Hepatics-C-Prediction-](https://github.com/SamiulAlom/Hepatics-C-Prediction-) | Hepatitis C prediction with SMOTE, boosting and calibration curves | Jupyter Notebook | 0 | 6mo ago |
+| [Semantic-Sentence](https://github.com/SamiulAlom/Semantic-Sentence) | 3-class Bangla semantic sentence classification, 5-fold CV | Jupyter Notebook | 0 | 7mo ago |
+| [News-Classification](https://github.com/SamiulAlom/News-Classification) | Bangla news classification with multilingual BERT | Jupyter Notebook | 0 | 7mo ago |
+| [Liver-Disease-Prediction-](https://github.com/SamiulAlom/Liver-Disease-Prediction-) | Liver disease prediction with a tuned XGBoost voting ensemble | Jupyter Notebook | 0 | 7mo ago |
+| [Hepatics-C-Prediction-](https://github.com/SamiulAlom/Hepatics-C-Prediction-) | Hepatitis C prediction with SMOTE, boosting and calibration curves | Jupyter Notebook | 0 | 7mo ago |
 | [semantic](https://github.com/SamiulAlom/semantic) | Bangla semantic dataset and baseline notebook | Jupyter Notebook | 0 | 1y ago |
 | [Student-Depression-Detection-Dataset](https://github.com/SamiulAlom/Student-Depression-Detection-Dataset) | Student depression detection dataset | — | 0 | 1y ago |
 | [Library-management](https://github.com/SamiulAlom/Library-management) | C# .NET library management API | C# | 0 | 2y ago |
@@ -131,12 +131,12 @@
 
 | When | What |
 |:--|:--|
-| 6d ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
-| 6d ago | Pushed to [Suicide-prediction](https://github.com/SamiulAlom/Suicide-prediction) |
+| 1w ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
+| 1w ago | Pushed to [Suicide-prediction](https://github.com/SamiulAlom/Suicide-prediction) |
 | 1w ago | Pushed to [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) |
 | 2w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 | 2w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 | 2w ago | Pushed to [agri_AI](https://github.com/SamiulAlom/agri_AI) |
 
 ---
-<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>08 Dec 2026, 08:34 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
+<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>08 Dec 2026, 20:51 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
