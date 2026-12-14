@@ -4,7 +4,7 @@
 
 <p align="center">I build trustworthy AI for healthcare and practical web apps — models that are calibrated, explainable and honest about uncertainty, and software that people actually use.</p>
 
-<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/hk1k-brain-age-benchmark">hk1k-brain-age-benchmark</a> <sub>(1d ago)</sub> · <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(1w ago)</sub> · <a href="https://github.com/SamiulAlom/Suicide-prediction">Suicide-prediction</a> <sub>(1w ago)</sub></p>
+<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/hk1k-brain-age-benchmark">hk1k-brain-age-benchmark</a> <sub>(2d ago)</sub> · <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(1w ago)</sub> · <a href="https://github.com/SamiulAlom/Suicide-prediction">Suicide-prediction</a> <sub>(1w ago)</sub></p>
 
 ## Featured projects
 
@@ -43,7 +43,7 @@
 
 | Repository | What it is | Language | ★ | Updated |
 |:--|:--|:--|:-:|:--|
-| [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) | Locked-test benchmark of feature, deep and foundation models for paediatric brain age from sleep-onset EEG and ECG (HK1K): code, analysis plan and derived results | Jupyter Notebook | 0 | 1d ago |
+| [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) | Locked-test benchmark of feature, deep and foundation models for paediatric brain age from sleep-onset EEG and ECG (HK1K): code, analysis plan and derived results | Jupyter Notebook | 0 | 2d ago |
 | [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 1w ago |
 | [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 2w ago |
 | [old-github-io](https://github.com/SamiulAlom/old-github-io) | Repository | — | 0 | 3w ago |
@@ -132,12 +132,12 @@
 
 | When | What |
 |:--|:--|
-| 1d ago | Pushed to [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) |
+| 2d ago | Pushed to [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) |
 | 1w ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
 | 1w ago | Pushed to [Suicide-prediction](https://github.com/SamiulAlom/Suicide-prediction) |
 | 2w ago | Pushed to [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) |
-| 2w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
+| 3w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 | 3w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 
 ---
-<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>13 Dec 2026, 20:20 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
+<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>14 Dec 2026, 09:09 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
