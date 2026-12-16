@@ -4,7 +4,7 @@
 
 <p align="center">I build trustworthy AI for healthcare and practical web apps — models that are calibrated, explainable and honest about uncertainty, and software that people actually use.</p>
 
-<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/hk1k-brain-age-benchmark">hk1k-brain-age-benchmark</a> <sub>(3d ago)</sub> · <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(1w ago)</sub> · <a href="https://github.com/SamiulAlom/Suicide-prediction">Suicide-prediction</a> <sub>(1w ago)</sub></p>
+<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/leadguard-ecg">leadguard-ecg</a> <sub>(18h ago)</sub> · <a href="https://github.com/SamiulAlom/hk1k-brain-age-benchmark">hk1k-brain-age-benchmark</a> <sub>(3d ago)</sub> · <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(2w ago)</sub></p>
 
 ## Featured projects
 
@@ -39,12 +39,13 @@
 <a href="https://github.com/SamiulAlom/sust-bank-loan-project"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/projects/sust-bank-loan-project.svg"><img src="./assets/dark/projects/sust-bank-loan-project.svg" width="49%" alt="BankAI Assistant: GPT-4 chatbot for banking questions; React front end with Laravel back end; Built for the SUST hackathon"></picture></a>
 </p>
 
-<details><summary><b>All other repositories (66)</b> — auto-listed, newest first</summary>
+<details><summary><b>All other repositories (67)</b> — auto-listed, newest first</summary>
 
 | Repository | What it is | Language | ★ | Updated |
 |:--|:--|:--|:-:|:--|
+| [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) | Reliability-aware ECG lead aggregation under signal corruption and dataset shift: code, analysis plan and derived results | Python | 0 | 18h ago |
 | [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) | Locked-test benchmark of feature, deep and foundation models for paediatric brain age from sleep-onset EEG and ECG (HK1K): code, analysis plan and derived results | Jupyter Notebook | 0 | 3d ago |
-| [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 1w ago |
+| [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 2w ago |
 | [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 2w ago |
 | [old-github-io](https://github.com/SamiulAlom/old-github-io) | Repository | — | 0 | 3w ago |
 | [skin-prn-peer-residual-tbp](https://github.com/SamiulAlom/skin-prn-peer-residual-tbp) | Jupyter Notebook project | Jupyter Notebook | 0 | 3w ago |
@@ -132,12 +133,12 @@
 
 | When | What |
 |:--|:--|
+| 18h ago | Published a release in [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
+| 19h ago | Open-sourced [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
 | 3d ago | Pushed to [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) |
-| 1w ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
-| 1w ago | Pushed to [Suicide-prediction](https://github.com/SamiulAlom/Suicide-prediction) |
+| 2w ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
+| 2w ago | Pushed to [Suicide-prediction](https://github.com/SamiulAlom/Suicide-prediction) |
 | 2w ago | Pushed to [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) |
-| 3w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
-| 3w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 
 ---
-<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>15 Dec 2026, 07:02 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
+<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>16 Dec 2026, 03:11 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
