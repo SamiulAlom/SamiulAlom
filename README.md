@@ -4,7 +4,7 @@
 
 <p align="center">I build trustworthy AI for healthcare and practical web apps — models that are calibrated, explainable and honest about uncertainty, and software that people actually use.</p>
 
-<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/leadguard-ecg">leadguard-ecg</a> <sub>(3d ago)</sub> · <a href="https://github.com/SamiulAlom/hk1k-brain-age-benchmark">hk1k-brain-age-benchmark</a> <sub>(6d ago)</sub> · <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(2w ago)</sub></p>
+<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/leadguard-ecg">leadguard-ecg</a> <sub>(3d ago)</sub> · <a href="https://github.com/SamiulAlom/hk1k-brain-age-benchmark">hk1k-brain-age-benchmark</a> <sub>(1w ago)</sub> · <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(2w ago)</sub></p>
 
 ## Featured projects
 
@@ -44,7 +44,7 @@
 | Repository | What it is | Language | ★ | Updated |
 |:--|:--|:--|:-:|:--|
 | [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) | Reliability-aware ECG lead aggregation under signal corruption and dataset shift: code, analysis plan and derived results | Python | 0 | 3d ago |
-| [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) | Locked-test benchmark of feature, deep and foundation models for paediatric brain age from sleep-onset EEG and ECG (HK1K): code, analysis plan and derived results | Jupyter Notebook | 0 | 6d ago |
+| [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) | Locked-test benchmark of feature, deep and foundation models for paediatric brain age from sleep-onset EEG and ECG (HK1K): code, analysis plan and derived results | Jupyter Notebook | 0 | 1w ago |
 | [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 2w ago |
 | [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 3w ago |
 | [old-github-io](https://github.com/SamiulAlom/old-github-io) | Repository | — | 0 | 3w ago |
@@ -136,9 +136,9 @@
 | 1d ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 | 3d ago | Pushed to [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
 | 3d ago | Published a release in [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
-| 3d ago | Open-sourced [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
-| 6d ago | Pushed to [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) |
+| 4d ago | Open-sourced [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
+| 1w ago | Pushed to [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) |
 | 2w ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
 
 ---
-<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>19 Dec 2026, 02:38 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
+<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>19 Dec 2026, 08:35 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
