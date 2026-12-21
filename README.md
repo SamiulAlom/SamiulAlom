@@ -47,7 +47,7 @@
 | [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) | Locked-test benchmark of feature, deep and foundation models for paediatric brain age from sleep-onset EEG and ECG (HK1K): code, analysis plan and derived results | Jupyter Notebook | 0 | 1w ago |
 | [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 2w ago |
 | [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 3w ago |
-| [old-github-io](https://github.com/SamiulAlom/old-github-io) | Repository | — | 0 | 4w ago |
+| [old-github-io](https://github.com/SamiulAlom/old-github-io) | Repository | — | 0 | 1mo ago |
 | [skin-prn-peer-residual-tbp](https://github.com/SamiulAlom/skin-prn-peer-residual-tbp) | Jupyter Notebook project | Jupyter Notebook | 0 | 1mo ago |
 | [eu-weee-srm-mfa](https://github.com/SamiulAlom/eu-weee-srm-mfa) | Code and derived results: strategic raw materials in EU WEEE, 2018-2024 | Python | 0 | 1mo ago |
 | [ana-hep2-healthy-population-review](https://github.com/SamiulAlom/ana-hep2-healthy-population-review) | Code and derived data: systematic review of ANA positivity by HEp-2 IIF titre in healthy and general populations | Python | 0 | 1mo ago |
@@ -141,4 +141,4 @@
 | 2w ago | Pushed to [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) |
 
 ---
-<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>21 Dec 2026, 09:41 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
+<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>21 Dec 2026, 19:29 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
