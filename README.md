@@ -4,7 +4,7 @@
 
 <p align="center">I build trustworthy AI for healthcare and practical web apps — models that are calibrated, explainable and honest about uncertainty, and software that people actually use.</p>
 
-<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/leadguard-ecg">leadguard-ecg</a> <sub>(1d ago)</sub> · <a href="https://github.com/SamiulAlom/hk1k-brain-age-benchmark">hk1k-brain-age-benchmark</a> <sub>(1w ago)</sub> · <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(3w ago)</sub></p>
+<p align="center"><b>Working on now:</b> <a href="https://github.com/SamiulAlom/leadguard-ecg">leadguard-ecg</a> <sub>(2d ago)</sub> · <a href="https://github.com/SamiulAlom/hk1k-brain-age-benchmark">hk1k-brain-age-benchmark</a> <sub>(1w ago)</sub> · <a href="https://github.com/SamiulAlom/heatwave-run-scan-fmci">heatwave-run-scan-fmci</a> <sub>(3w ago)</sub></p>
 
 ## Featured projects
 
@@ -43,7 +43,7 @@
 
 | Repository | What it is | Language | ★ | Updated |
 |:--|:--|:--|:-:|:--|
-| [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) | Reliability-aware ECG lead aggregation under signal corruption and dataset shift: code, analysis plan and derived results | Python | 0 | 1d ago |
+| [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) | Reliability-aware ECG lead aggregation under signal corruption and dataset shift: code, analysis plan and derived results | Python | 0 | 2d ago |
 | [hk1k-brain-age-benchmark](https://github.com/SamiulAlom/hk1k-brain-age-benchmark) | Locked-test benchmark of feature, deep and foundation models for paediatric brain age from sleep-onset EEG and ECG (HK1K): code, analysis plan and derived results | Jupyter Notebook | 0 | 1w ago |
 | [heatwave-run-scan-fmci](https://github.com/SamiulAlom/heatwave-run-scan-fmci) | Exact distributions of heatwave run and scan indices under a trending Markov chain: code and derived results | Python | 0 | 3w ago |
 | [public-domain-day-editions](https://github.com/SamiulAlom/public-domain-day-editions) | Analysis code and outputs: new editions, publishers and free digital copies after US Public Domain Days, 2019-2025 | Jupyter Notebook | 0 | 4w ago |
@@ -87,7 +87,7 @@
 | [quiz-app](https://github.com/SamiulAlom/quiz-app) | Quiz app with login, timed quiz and results | JavaScript | 0 | 3y ago |
 | [react-mantra](https://github.com/SamiulAlom/react-mantra) | Early web-development practice | JavaScript | 0 | 3y ago |
 | [my-app](https://github.com/SamiulAlom/my-app) | Early web-development practice | JavaScript | 0 | 3y ago |
-| [shopping-Card](https://github.com/SamiulAlom/shopping-Card) | Early web-development practice | HTML | 0 | 3y ago |
+| [shopping-Card](https://github.com/SamiulAlom/shopping-Card) | Early web-development practice | HTML | 0 | 4y ago |
 | [Bank](https://github.com/SamiulAlom/Bank) | Early web-development practice | JavaScript | 0 | 4y ago |
 | [css_gird](https://github.com/SamiulAlom/css_gird) | Early web-development practice | HTML | 0 | 4y ago |
 | [coffe_site](https://github.com/SamiulAlom/coffe_site) | Coffee shop landing page | HTML | 1 | 4y ago |
@@ -133,12 +133,12 @@
 
 | When | What |
 |:--|:--|
-| 1d ago | Pushed to [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
-| 1d ago | Published a release in [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
+| 2d ago | Pushed to [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
+| 2d ago | Published a release in [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
 | 1w ago | Pushed to [SamiulAlom.github.io](https://github.com/SamiulAlom/SamiulAlom.github.io) |
 | 1w ago | Pushed to [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
 | 1w ago | Published a release in [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
 | 1w ago | Open-sourced [leadguard-ecg](https://github.com/SamiulAlom/leadguard-ecg) |
 
 ---
-<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>25 Dec 2026, 15:11 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
+<sub>This profile rebuilds itself every 6 hours from the GitHub API — last run <b>25 Dec 2026, 20:51 UTC</b>. Project names and features live in <a href="./profile.json">profile.json</a>; everything else is automatic. <a href="https://github.com/SamiulAlom/SamiulAlom/actions/workflows/profile.yml">Workflow ↗</a></sub>
